@@ -29,8 +29,7 @@ h1 {
 # TMDB API key
 import os
 
-API_KEY = os.environ.get("c8292150e06cc85f3dadc1df32d5d0b6")
-
+API_KEY = os.environ.get("TMDB_API_KEY")
 
 # Load movie data
 movies_dict = pickle.load(open('movie_dict.pkl', 'rb'))
